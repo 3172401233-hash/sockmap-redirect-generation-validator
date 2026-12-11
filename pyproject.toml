@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sockmap-redirect-generation-validator"
+version = "1.0.0"
+description = "Deterministic generation-fencing validator for hot-replaced sockmap-style stream redirectors"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task" }]
+dependencies = []
+
+[project.scripts]
+sockmap-redirect-validator = "sockmap_redirect_generation.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sockmap_redirect_generation*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra"

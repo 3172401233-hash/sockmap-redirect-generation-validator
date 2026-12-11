@@ -1,0 +1,11 @@
+{
+  "mode": "deterministic-capacity-model",
+  "switch_ms": 80.0,
+  "total_messages": 1000000,
+  "lost_messages": 0,
+  "baseline_throughput_rps": 1000000.0,
+  "hardened_throughput_rps": 918000.0,
+  "baseline_p99_ms": 1.05726,
+  "hardened_p99_ms": 1.163874,
+  "notes": "Replace these values with real sockmap/proxy measurements. Thresholds: switch <= 1000 ms, loss < 0.01%, throughput >= 75% baseline, P99 increase <= 15%."
+}
